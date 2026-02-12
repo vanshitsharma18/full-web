@@ -1,0 +1,52 @@
+# Node modules (very important)
+node_modules/
+
+# Environment variables (secrets)
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional)
+.vscode/
+
+# Build / dist folders
+dist/
+build/
+
+# MongoDB local data (if any)
+data/
+# Node modules (very important)
+node_modules/
+
+# Environment variables (secrets)
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional)
+.vscode/
+
+# Build / dist folders
+dist/
+build/
+
+# MongoDB local data (if any)
+data/
