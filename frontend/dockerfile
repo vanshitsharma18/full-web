@@ -1,20 +1,7 @@
-# Use Node.js image
-FROM node:18
+FROM nginx:alpine
 
-# Set working directory
-WORKDIR /app
+COPY . /usr/share/nginx/html
 
-# Copy package files
-COPY package*.json ./
+EXPOSE 80
 
-# Install dependencies
-RUN npm install
-
-# Copy remaining source code
-COPY . .
-
-# Expose frontend port (adjust if different)
-EXPOSE 3000
-
-# Start frontend
-CMD ["npm", "start"]
+CMD ["nginx", "-g", "daemon off;"]
