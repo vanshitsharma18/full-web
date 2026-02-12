@@ -1,4 +1,4 @@
-const API = "http://localhost:5000/users";
+const API = "http://backend:5000/users";
 
 // Add user
 async function addUser() {

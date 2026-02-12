@@ -11,7 +11,7 @@ app.use(cors());          // Allow frontend requests
 app.use(express.json());  // Read JSON data from frontend
 
 // Connect to MongoDB
-mongoose.connect("mongodb://127.0.0.1:27017/simpleDB")
+mongoose.connect("mongodb://mongodb:27017/simpleDB")
   .then(() => console.log("MongoDB Connected"))
   .catch(err => console.log("MongoDB Error:", err));
 
